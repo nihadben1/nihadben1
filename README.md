@@ -42,13 +42,13 @@
 
 | Project | What it shows | Stack |
 |---|---|---|
-| **SmartPen: Dysgraphia Detection** | Full stack containerized as a **4-service Docker Compose app** (Flask dashboard, Streamlit UI, ML classifier, real-time predictor) with a dedicated network, shared volumes and restart policies | Docker · Compose · Python · TensorFlow/Keras · ESP32 |
+| **[SmartPen: Dysgraphia Detection](https://github.com/nihadben1/smartpen-docker)** | Full stack containerized as a **4-service Docker Compose app** (Flask dashboard, Streamlit UI, ML classifier, real-time predictor) with a dedicated network, shared volumes and restart policies | Docker · Compose · Python · TensorFlow/Keras · ESP32 |
 | **CGEL: Medical College Website** | Built and **deployed to production** on a cPanel server with its own domain ([cgel-gastro.com](https://cgel-gastro.com)) | Next.js · Tailwind · Git · cPanel |
 | **PMS: Hotel Management Platform** | Multi-role SaaS with web + mobile apps, RBAC, 2FA and facial-recognition attendance (Bachelor's thesis, 19.5/20) | Next.js · TypeScript · React Native · Convex · Prisma · Clerk |
 | **Fustany: Dress Rental Platform** | End-to-end rental e-commerce with a multi-role back-office | Next.js · TypeScript · Prisma · PostgreSQL |
 | **PFEasy: Final-Year Project Manager** | University platform for topic selection and supervisor assignment, with a Dockerized database | Next.js · Prisma · PostgreSQL · Docker |
 
-> Most of these repositories are private (client or academic work). Ask me for a demo or a code walkthrough.
+> SmartPen is public: [smartpen-docker](https://github.com/nihadben1/smartpen-docker). The other repositories are private (client or academic work), so ask me for a demo or a code walkthrough.
 
 ### GitHub stats
 
